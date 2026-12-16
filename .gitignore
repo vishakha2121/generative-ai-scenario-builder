@@ -56424,29 +56424,3 @@ env/
 *.db
 *.sqlite
 *.sqlite3
-
-# Logs
-*.log
-logs/
-
-# Python testing
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Node
-node_modules/
-frontend/node_modules/
-
-# Build files
-dist/
-build/
-frontend/dist/
-
-# IDE
-.vscode/
-.idea/
-
-# Operating system
-.DS_Store
-Thumbs.db
